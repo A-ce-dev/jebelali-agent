@@ -1,0 +1,7 @@
+streamlit
+llama-index
+llama-index-retrievers-bm25
+llama-index-embeddings-openai
+openai
+rank-bm25
+python-dotenv
